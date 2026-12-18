@@ -8,11 +8,11 @@
     {
       "name": "koonei-product-factory",
       "source": "./",
-      "version": "2.2.0",
+      "version": "2.2.1",
       "description": "Rebuild a competitor's web app and sales funnel under a new brand.",
       "strict": false,
       "skills": [
-        "./versions/v2.2.0/koonei-product-factory-v2"
+        "./versions/v2.2.1/koonei-product-factory-v2"
       ]
     }
   ]

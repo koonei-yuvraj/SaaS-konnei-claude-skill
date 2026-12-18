@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.2.1 (2026-12-18, requested by koonei-yuvraj)
+- **Added:** a 🧾 Jira line in every step report, naming the Jira sprint task of the step just finished (sub-steps point to their parent task, e.g. 5a/5b/5c → "<Product> 5 · Build in Claude Code + test + handover pack") and reminding to log the step's total time there. Closes the tracker item "Add a mapping table to the skill and show the Jira step in each step report" together with 2.2.0.
+
 ## 2.2.0 (2026-12-18, requested by koonei-yuvraj)
 - **Changed:** steps renumbered to match the official workflow and the Jira sprint tasks (New MVP Workflow v3, SaaS space): 1a Intake · 1b Competitor mapping · 2 MVP + product document · 3a Name and domain · 3b Brand file · 4 Design · 5a Build · 5b Test · 5c Handover pack · 6 Devs integrate, then launch (Jira 6a–6e). Old step N maps to: 1→1a, 2→1b, 3→2, 4→3a, 5→3b, 6→4, 7→5a, 8→5b, 9→5c, 10→6.
 - **Added:** a table mapping each Jira step (0–7) to the skill's steps and owners, and a rule to always use Jira step numbers in step reports, `00_status.md` and team messages.
