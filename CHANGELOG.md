@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.1.0 (2026-12-18, requested by koonei-yuvraj)
+- **Added:** an "Updating this skill (always saved to GitHub)" section. Whenever Claude changes this skill, it also commits the new version to this repo: a new `versions/` folder, the plugin pointed at it, a changelog entry, a push to `main` and a `release/vX.Y.Z` branch.
+
 ## 2.0.0
 Skill renamed to `koonei-product-factory-v2`.
 - **Added:** a "Do you want a zip of everything so far?" question at the end of step 3. It builds `<Competitor>_steps_1-3.zip` with steps 1-3 and never includes `00_test_account.md`.
