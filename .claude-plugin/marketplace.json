@@ -1,15 +1,19 @@
 {
   "name": "koonei-skills",
-  "owner": { "name": "Koonei" },
+  "owner": {
+    "name": "Koonei"
+  },
   "description": "Koonei's Claude skills",
   "plugins": [
     {
       "name": "koonei-product-factory",
       "source": "./",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "description": "Rebuild a competitor's web app and sales funnel under a new brand.",
       "strict": false,
-      "skills": ["./versions/v2.1.0/koonei-product-factory-v2"]
+      "skills": [
+        "./versions/v2.2.0/koonei-product-factory-v2"
+      ]
     }
   ]
 }

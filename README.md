@@ -18,6 +18,7 @@ Version-controlled home of the **Koonei Product Factory** skill.
 | 1.0.0 | `koonei-product-factory` | `versions/v1.0.0/koonei-product-factory` |
 | 2.0.0 | `koonei-product-factory-v2` | `versions/v2.0.0/koonei-product-factory-v2` |
 | 2.1.0 | `koonei-product-factory-v2` | `versions/v2.1.0/koonei-product-factory-v2` |
+| 2.2.0 | `koonei-product-factory-v2` | `versions/v2.2.0/koonei-product-factory-v2` |
 
 ## Install in Claude Code
 
